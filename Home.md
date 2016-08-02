@@ -1,6 +1,6 @@
 Welcome to the UHI_googleEarth wiki!
 
-Key applications for using Google Earth:
+Key points to cover for Google Earth:
 
 1. Adding features
 
