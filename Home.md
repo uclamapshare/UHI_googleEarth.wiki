@@ -10,4 +10,6 @@ Key points to cover for Google Earth:
 
    [https://help.sketchup.com/en/article/3000149](https://help.sketchup.com/en/article/3000149)
 
-4. Creating Tours
+4. Adding Social Explorer data as images 
+
+5. Creating Tours
