@@ -1,4 +1,6 @@
-Welcome to the UHI_googleEarth wiki!
+Welcome to the UHI Google Earth Workshop!!!
+
+Are you READY TO RUMBLE?!
 
 * Introduction to mapping and data collection: using Google Earth Pro
 * Using Social Explorer and UHI datasets: redlining maps, Sanborn insurance maps, census data, photo archives, historical maps of Los Angeles
