@@ -9,3 +9,11 @@ Los Angeles Boundaries (51 different geographic boundaries all available in KML)
 WPA maps (beautiful set of Works Progress Adminstration maps for Los Angeles city circa 1939):
 [http://digitallibrary.usc.edu/cdm/landingpage/collection/p15799coll120](http://digitallibrary.usc.edu/cdm/landingpage/collection/p15799coll120)
 
+Sanborn Maps via Proquest
+[http://guides.library.ucla.edu/go.php?c=5618440](http://guides.library.ucla.edu/go.php?c=5618440)
+
+Social Explorer (complete US historical census)
+[http://guides.library.ucla.edu/go.php?c=5618543](http://guides.library.ucla.edu/go.php?c=5618543)
+
+
+
