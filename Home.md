@@ -8,7 +8,7 @@ Key points to cover for Google Earth:
 
 3. [Importing 3D Models](https://github.com/uclamapshare/UHI_googleEarth/wiki/3.-Importing-3D-Models)
 
-   More info: [https://help.sketchup.com/en/article/3000149](https://help.sketchup.com/en/article/3000149)
+   (More info) [https://help.sketchup.com/en/article/3000149](https://help.sketchup.com/en/article/3000149)
 
 4. [Adding Social Explorer data](https://github.com/uclamapshare/UHI_googleEarth/wiki/4.-Adding-Social-Explorer-Data)
 
