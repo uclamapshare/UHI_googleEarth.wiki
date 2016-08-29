@@ -1,5 +1,10 @@
 Welcome to the UHI_googleEarth wiki!
 
+Introduction to mapping and data collection: using Google Earth Pro
+Using Social Explorer and UHI datasets: redlining maps, Sanborn insurance maps, census data, photo archives, historical maps of Los Angeles
+What Data can be collected and mapped from the field (ie, geo-tagged photographs)? 
+
+
 Key points to cover for Google Earth:
 
 1. [Adding features](https://github.com/uclamapshare/UHI_googleEarth/wiki/1.-Adding-features)
