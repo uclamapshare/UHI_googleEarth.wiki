@@ -12,4 +12,4 @@ Key points to cover for Google Earth:
 
 5. [Creating Tours] (https://github.com/uclamapshare/UHI_googleEarth/wiki/5.-Creating-Tours)
 
-6. [Data Organization Techniques] (https://github.com/uclamapshare/UHI_googleEarth/wiki/6.-Data-Organization-Techniques)
+6. [Tips] (https://github.com/uclamapshare/UHI_googleEarth/wiki/6.-Data-Organization-Techniques)
