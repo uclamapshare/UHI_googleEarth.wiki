@@ -28,12 +28,9 @@ Los Angeles historical maps
 
 Macro–Los Angeles from 1857-present (KMZ)
 
-Google satellite imagery and streetview
-
+[Historical Google satellite imagery] (https://support.google.com/earth/answer/183758?hl=en) and streetview
 Images
-
 Streetview
-
 Ex: Olvera Street 2008, 2014
 
 Demographic data, including country of origin data: Social Explorer 
