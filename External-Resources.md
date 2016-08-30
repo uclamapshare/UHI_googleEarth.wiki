@@ -29,49 +29,22 @@ https://github.com/uclamapshare/UHI_googleEarth/blob/master/UHI%20Master%20KMZ.k
 
 ### Historical Google satellite imagery tutorial
 
-(https://support.google.com/earth/answer/183758?hl=en)[https://support.google.com/earth/answer/183758?hl=en]
+[https://support.google.com/earth/answer/183758?hl=en](https://support.google.com/earth/answer/183758?hl=en)
 
+### LA County Open Data Portal
 
+[https://data.lacounty.gov/browse?limitTo=maps&utf8=%E2%9C%93 ](https://data.lacounty.gov/browse?limitTo=maps&utf8=%E2%9C%93 )
 
-Demographic data, including country of origin data: Social Explorer 
+### Redlining and HOA reports for Los Angeles
 
-Sample project
+[https://www.dropbox.com/s/73xucq2auq1i5c1/Redlining.kmz?dl=0](https://www.dropbox.com/s/73xucq2auq1i5c1/Redlining.kmz?dl=0)
 
-15 minute tutorial
+Source: [http://salt.unc.edu/T-RACES/](http://salt.unc.edu/T-RACES/)
 
-ArcMap
+### Los Angeles Murals
 
-An ESRI Way to GIS Tutorial
+[http://sandbox.idre.ucla.edu/kml/RobinDunitzSlidesOfLosAngelesMurals_1925_2002.kml](http://sandbox.idre.ucla.edu/kml/RobinDunitzSlidesOfLosAngelesMurals_1925_2002.kml)
 
-LA County Open Data Portal
+### Micro–La Placita (Senoratown) from 1780s-present
 
-https://data.lacounty.gov/browse?limitTo=maps&utf8=%E2%9C%93 
-
-Buildings and Land Use
-
-ZIMAS http://zimas.lacity.org/
-
-Google Earth Pro for Parcel data
-
-Building Footprints (Illustrator) (link to shapefile)
-
-Zoning (Illustrator)
-
-Transportation data (Illustrator) (rail, subway, bus, highway, and bike)
-
-Crime Mapping 
-
-Omega Group
-
-LA Times Crime Maps
-
-Redlining (A, B, C, D) and HOA reports for Los Angeles(T-Races website) (KMZ)(Illustrator)
-
-Sanborn Maps (images) (KMZ) (No one has this as a primary dataset, but you can use it as a secondary dataset if you wish.)
-
-LA Murals (KML)(Web)
-
-CO2 Outputs: http://hestia.project.asu.edu/audience_researchers.shtml (need to email for file password)
-
-
-
+[https://www.dropbox.com/s/dgaef7s1n0540ty/La%20Placita%20Historical%20Maps.kmz?dl=0](https://www.dropbox.com/s/dgaef7s1n0540ty/La%20Placita%20Historical%20Maps.kmz?dl=0)
