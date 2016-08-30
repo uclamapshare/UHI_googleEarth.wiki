@@ -6,7 +6,7 @@ https://github.com/uclamapshare/UHI_googleEarth/blob/master/UHI%20Master%20Googl
 * 5 historical maps of La Placita
 * 4 Sanborn map sheets of La Placita
 * 30+ historical maps of Los Angeles (1857~)
-* Redlining maps
+* 4 redlining maps of Los Angeles + 1 vector version that includes link to original documents
 
 ### Historical KML Files:
 
