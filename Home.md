@@ -22,6 +22,7 @@ Note: Google Earth Pro requires a license key. If you do not have a key, use you
 * Using Social Explorer and UHI datasets: redlining maps, Sanborn insurance maps, census data, photo archives, historical maps of Los Angeles
 * What Data can be collected and mapped from the field (ie, geo-tagged photographs)? 
 
+[Sample Westside Tour] (https://github.com/uclamapshare/UHI_googleEarth/blob/master/WestsidePeoplesGuideTour.kmz)
 
 Key points to cover for Google Earth:
 
