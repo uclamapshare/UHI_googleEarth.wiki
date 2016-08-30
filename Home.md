@@ -2,9 +2,9 @@
 
 _With less beach time,_
 
-_Need for Google Earth Pro?,_
+_You need Google Earth Pro,_
 
-_Then download below._ 
+_Please download now._ 
 
 ***
 
