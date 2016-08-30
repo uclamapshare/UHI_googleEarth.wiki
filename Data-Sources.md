@@ -17,33 +17,59 @@ Social Explorer (complete US historical census)
 
 
 Thick Mapping LA: The “delayering” of the City of Angels
+
 Introduction to Los Angeles data-sets.
+
 Los Angeles historical maps
+
 Macro–Los Angeles from 1857-present (KMZ)
+
 Google satellite imagery and streetview
+
 Images
+
 Streetview
+
 Ex: Olvera Street 2008, 2014
+
 Demographic data, including country of origin data: Social Explorer 
+
 Sample project
+
 15 minute tutorial
+
 ArcMap
+
 An ESRI Way to GIS Tutorial
+
 LA County Open Data Portal
+
 https://data.lacounty.gov/browse?limitTo=maps&utf8=%E2%9C%93 
+
 Buildings and Land Use
+
 ZIMAS http://zimas.lacity.org/
+
 Google Earth Pro for Parcel data
+
 Building Footprints (Illustrator) (link to shapefile)
+
 Zoning (Illustrator)
+
 Transportation data (Illustrator) (rail, subway, bus, highway, and bike)
+
 Crime Mapping 
+
 Omega Group
+
 LA Times Crime Maps
-Redlining (A, B, C, D) and HOA reports for Los Angeles(T-Races website) 
-(KMZ)(Illustrator)
+
+Redlining (A, B, C, D) and HOA reports for Los Angeles(T-Races website) (KMZ)(Illustrator)
+
 Sanborn Maps (images) (KMZ) (No one has this as a primary dataset, but you can use it as a secondary dataset if you wish.)
+
 LA Murals (KML)(Web)
+
 CO2 Outputs: http://hestia.project.asu.edu/audience_researchers.shtml (need to email for file password)
 
 
