@@ -1,10 +1,14 @@
 ## Welcome to the UHI Google Earth Workshop!!!
 
-_Fading beach trips,_
+_With less beach time,_
 
 _Need for Google Earth Pro?,_
 
-_Then download below: Get it [here](http://www.google.com/earth/download/gep/agree.html) if not._
+_Then download below: 
+
+[http://www.google.com/earth/download/gep/agree.html](http://www.google.com/earth/download/gep/agree.html)
+
+Note: Google Earth Pro requires a license key. If you do not have a key, use your email address and the key **GEPFREE **to sign in. 
 
 
 ## Introduction
