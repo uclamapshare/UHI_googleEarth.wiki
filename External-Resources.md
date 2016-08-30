@@ -2,6 +2,10 @@
 
 https://github.com/uclamapshare/UHI_googleEarth/blob/master/UHI%20Master%20Google%20Earth.kmz
 (make sure to download the file locally)
+* 5 historical maps of La Placita
+* 4 Sanborn map sheets of La Placita
+* 30+ historical maps of Los Angeles (1857~)
+* Redlining maps
 
 ### Historical KML Files:
 
