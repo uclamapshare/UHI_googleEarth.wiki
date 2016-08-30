@@ -4,7 +4,10 @@ _With less beach time,_
 
 _Need for Google Earth Pro?,_
 
-_Then download below:_ 
+_Then download below._ 
+
+***
+
 
 [http://www.google.com/earth/download/gep/agree.html](http://www.google.com/earth/download/gep/agree.html)
 
