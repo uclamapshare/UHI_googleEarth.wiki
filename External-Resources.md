@@ -8,30 +8,30 @@ https://github.com/uclamapshare/UHI_googleEarth/blob/master/UHI%20Master%20KMZ.k
 [http://www.hypercities.com/maplibrary/maplibrary.html](http://www.hypercities.com/maplibrary/maplibrary.html)
 
 ### Los Angeles Boundaries (51 different geographic boundaries all available in KML):
+
 [http://boundaries.latimes.com/sets/](http://boundaries.latimes.com/sets/) 
 
 ### WPA maps (beautiful set of Works Progress Adminstration maps for Los Angeles city circa 1939):
+
 [http://digitallibrary.usc.edu/cdm/landingpage/collection/p15799coll120](http://digitallibrary.usc.edu/cdm/landingpage/collection/p15799coll120)
 
 ### Sanborn Maps via Proquest
+
 [http://guides.library.ucla.edu/go.php?c=5618440](http://guides.library.ucla.edu/go.php?c=5618440)
 
 ### Social Explorer (complete US historical census)
+
 [http://guides.library.ucla.edu/go.php?c=5618543](http://guides.library.ucla.edu/go.php?c=5618543)
 
+### Macro–Los Angeles from 1857-present
 
-Thick Mapping LA: The “delayering” of the City of Angels
+[http://sandbox.idre.ucla.edu/kml/Los%20Angeles%20Historical%20Maps.kmz](http://sandbox.idre.ucla.edu/kml/Los%20Angeles%20Historical%20Maps.kmz)
 
-Introduction to Los Angeles data-sets.
+### Historical Google satellite imagery tutorial
 
-Los Angeles historical maps
+(https://support.google.com/earth/answer/183758?hl=en)[https://support.google.com/earth/answer/183758?hl=en]
 
-Macro–Los Angeles from 1857-present (KMZ)
 
-[Historical Google satellite imagery] (https://support.google.com/earth/answer/183758?hl=en) and streetview
-Images
-Streetview
-Ex: Olvera Street 2008, 2014
 
 Demographic data, including country of origin data: Social Explorer 
 
