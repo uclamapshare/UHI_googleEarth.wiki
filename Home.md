@@ -1,10 +1,8 @@
 Welcome to the UHI Google Earth Workshop!!!
 
-  _Check for the software,_
-
-  _Is Google Earth Pro installed,_
-
-  _Get it [here](http://www.google.com/earth/download/gep/agree.html) if not._
+Check for the software,
+Is Google Earth Pro installed,
+Get it [here](http://www.google.com/earth/download/gep/agree.html) if not.
 
 * Introduction to mapping and data collection: using Google Earth Pro
 * Using Social Explorer and UHI datasets: redlining maps, Sanborn insurance maps, census data, photo archives, historical maps of Los Angeles
