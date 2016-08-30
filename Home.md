@@ -1,10 +1,10 @@
 ## Welcome to the UHI Google Earth Workshop!!!
 
-_With less beach time,_
+_Hot days are ending,_
 
-_You need Google Earth Pro,_
+_You will need Google Earth Pro,_
 
-_Please download now._ 
+_Please download it now._ 
 
 ***
 
