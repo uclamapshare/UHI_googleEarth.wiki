@@ -1,10 +1,10 @@
 ## Welcome to the UHI Google Earth Workshop!!!
 
-_Check for the software,_
+_Fading beach trips,_
 
-_Is Google Earth Pro installed,_
+_Need for Google Earth Pro?,_
 
-_Get it [here](http://www.google.com/earth/download/gep/agree.html) if not._
+_Then download below: Get it [here](http://www.google.com/earth/download/gep/agree.html) if not._
 
 
 ## Introduction
