@@ -9,7 +9,7 @@ _Then download below:_
 [http://www.google.com/earth/download/gep/agree.html](http://www.google.com/earth/download/gep/agree.html)
 
 
-Note: Google Earth Pro requires a license key. If you do not have a key, use your email address and the key **GEPFREE ** to sign in. 
+Note: Google Earth Pro requires a license key. If you do not have a key, use your email address and the key GEPFREE to sign in. 
 
 
 ## Introduction
