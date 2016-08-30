@@ -1,18 +1,22 @@
+### UHI Master KMZ File:
 
-Historical KML Files:
+https://github.com/uclamapshare/UHI_googleEarth/blob/master/UHI%20Master%20KMZ.kmz
+(make sure to download the file locally)
+
+### Historical KML Files:
 
 [http://www.hypercities.com/maplibrary/maplibrary.html](http://www.hypercities.com/maplibrary/maplibrary.html)
 
-Los Angeles Boundaries (51 different geographic boundaries all available in KML):
+### Los Angeles Boundaries (51 different geographic boundaries all available in KML):
 [http://boundaries.latimes.com/sets/](http://boundaries.latimes.com/sets/) 
 
-WPA maps (beautiful set of Works Progress Adminstration maps for Los Angeles city circa 1939):
+### WPA maps (beautiful set of Works Progress Adminstration maps for Los Angeles city circa 1939):
 [http://digitallibrary.usc.edu/cdm/landingpage/collection/p15799coll120](http://digitallibrary.usc.edu/cdm/landingpage/collection/p15799coll120)
 
-Sanborn Maps via Proquest
+### Sanborn Maps via Proquest
 [http://guides.library.ucla.edu/go.php?c=5618440](http://guides.library.ucla.edu/go.php?c=5618440)
 
-Social Explorer (complete US historical census)
+### Social Explorer (complete US historical census)
 [http://guides.library.ucla.edu/go.php?c=5618543](http://guides.library.ucla.edu/go.php?c=5618543)
 
 
