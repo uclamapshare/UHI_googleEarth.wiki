@@ -1,6 +1,6 @@
 ### UHI Master KMZ File:
 
-https://github.com/uclamapshare/UHI_googleEarth/blob/master/UHI%20Master%20KMZ.kmz
+https://github.com/uclamapshare/UHI_googleEarth/blob/master/UHI%20Master%20Google%20Earth.kmz
 (make sure to download the file locally)
 
 ### Historical KML Files:
