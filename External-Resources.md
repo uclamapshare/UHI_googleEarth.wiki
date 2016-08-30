@@ -24,21 +24,11 @@ https://github.com/uclamapshare/UHI_googleEarth/blob/master/UHI%20Master%20Googl
 
 [http://guides.library.ucla.edu/go.php?c=5618440](http://guides.library.ucla.edu/go.php?c=5618440)
 
-### Social Explorer (complete US historical census)
-
-[http://guides.library.ucla.edu/go.php?c=5618543](http://guides.library.ucla.edu/go.php?c=5618543)
 
 ### Macro–Los Angeles from 1857-present
 
 [http://sandbox.idre.ucla.edu/kml/Los%20Angeles%20Historical%20Maps.kmz](http://sandbox.idre.ucla.edu/kml/Los%20Angeles%20Historical%20Maps.kmz)
 
-### Historical Google satellite imagery tutorial
-
-[https://support.google.com/earth/answer/183758?hl=en](https://support.google.com/earth/answer/183758?hl=en)
-
-### LA County Open Data Portal
-
-[https://data.lacounty.gov/browse?limitTo=maps&utf8=%E2%9C%93 ](https://data.lacounty.gov/browse?limitTo=maps&utf8=%E2%9C%93 )
 
 ### Redlining and HOA reports for Los Angeles
 
@@ -53,3 +43,22 @@ Source: [http://salt.unc.edu/T-RACES/](http://salt.unc.edu/T-RACES/)
 ### Micro–La Placita (Senoratown) from 1780s-present
 
 [https://www.dropbox.com/s/dgaef7s1n0540ty/La%20Placita%20Historical%20Maps.kmz?dl=0](https://www.dropbox.com/s/dgaef7s1n0540ty/La%20Placita%20Historical%20Maps.kmz?dl=0)
+
+
+
+
+### LA County Open Data Portal
+
+[https://data.lacounty.gov/browse?limitTo=maps&utf8=%E2%9C%93 ](https://data.lacounty.gov/browse?limitTo=maps&utf8=%E2%9C%93 )
+
+***
+
+## Tutorials
+
+### Social Explorer (complete US historical census)
+
+[http://guides.library.ucla.edu/go.php?c=5618543](http://guides.library.ucla.edu/go.php?c=5618543)
+
+### Historical Google satellite imagery tutorial
+
+[https://support.google.com/earth/answer/183758?hl=en](https://support.google.com/earth/answer/183758?hl=en)
