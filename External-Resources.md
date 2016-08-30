@@ -1,6 +1,7 @@
 ### UHI Master KMZ File:
 
-https://github.com/uclamapshare/UHI_googleEarth/blob/master/UHI%20Master%20Google%20Earth.kmz
+https://github.com/uclamapshare/UHI_googleEarth/blob/master/UHI%20Master%20Google%20Earth%20v2.kmz
+
 (make sure to download the file locally)
 * 5 historical maps of La Placita
 * 4 Sanborn map sheets of La Placita
