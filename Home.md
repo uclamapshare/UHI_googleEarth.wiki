@@ -1,6 +1,6 @@
 ## Welcome to the UHI Google Earth Workshop!!!
 
-_Hot days are ending,_
+_Hot days are still here,_
 
 _You will need Google Earth Pro,_
 
